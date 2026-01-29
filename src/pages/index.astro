@@ -1,11 +1,30 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Connie Deng">
+  <main class="flex flex-col h-full">
+    <h1 class="text-6xl font-bold text-theme-dark mb-5">Connie Deng</h1>
+    <p class="text-2xl mb-1">Incoming SWE intern @ Bloomberg</p>
+    <p class="text-lg mb-5">
+      studying Math + Business w/ a minor in Computer Science @ Binghamton University
+    </p>
+    <p>current interests:</p>
+    <ul class="list-disc list-inside mb-2">
+      <li>ML Infrastructure</li>
+	  <li>Graphics</li>
+	  <li>High Performance Computing</li>
+
+    </ul>
+    <p>previously:</p>
+    <ul class="list-disc list-inside mb-5">
+      <li>backend software @ BOFA</li>
+	  <li>research fellow @ MILA</li>
+    </ul>
+    <div class="mt-auto">
+
+      <p class="my-2">cdeng9 [at] binghamton.edu</p>
+    </div>
+  </main>
 </Layout>
